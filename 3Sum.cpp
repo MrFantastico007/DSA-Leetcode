@@ -1,4 +1,4 @@
-//omly class solution
+//omly class solution is available 
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
